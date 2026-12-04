@@ -1,6 +1,6 @@
 {
-  "source_sha": "17db01f873fe4518af62f5c1e3ac4bf5929dd163",
-  "file_count": 136,
+  "source_sha": "959a8a33a26c3355b142084e9418cee45fd372c3",
+  "file_count": 142,
   "files": {
     ".nojekyll": {
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -9,6 +9,10 @@
     "404.html": {
       "sha256": "a2f8ed65b9522765a7b8551bd3691cbf8b04b177354e3a0066bb6694e83ca074",
       "bytes": 3844
+    },
+    "CNAME": {
+      "sha256": "8aab0ab92a0b8cd88a0fb3ed2be99b52f6beea2c3745c7d03b971ff560ad5a9f",
+      "bytes": 17
     },
     "_headers": {
       "sha256": "f0055ac73da9b4f331b80bf80409f40f7c0143e57d57139819c87663484620df",
@@ -394,10 +398,6 @@
       "sha256": "ef1a0ceab04cea36f8b8f8aa5c543574bbe799b2630f29b7f940c5b3fa578e45",
       "bytes": 22619
     },
-    "CNAME": {
-      "sha256": "8aab0ab92a0b8cd88a0fb3ed2be99b52f6beea2c3745c7d03b971ff560ad5a9f",
-      "bytes": 17
-    },
     "contact/index.html": {
       "sha256": "15e34972afec4b85a222b18642fb6c7c7a2c5efb18d61e84b19f4ecfb1891b21",
       "bytes": 17339
@@ -483,8 +483,8 @@
       "bytes": 15539
     },
     "insights/index.html": {
-      "sha256": "325170a2f49da523f995e8cebb59ddfecbea3b8e5f048f0bc7e86479a1d8ec91",
-      "bytes": 17270
+      "sha256": "06c7d65f241679656a00faf3faba06b9496a2abd8fede295d28dc6ad9733a5ae",
+      "bytes": 17672
     },
     "insights/is-your-google-ads-agency-doing-a-good-job/index.html": {
       "sha256": "70644f90cc014cfe608459a2df34134518802ec519dfe290f60f5d5e86d1667d",
@@ -501,6 +501,30 @@
     "insights/real-cost-of-not-tracking-conversions/index.html": {
       "sha256": "b0311c96a2d2785b0f8d31a5680c33172a4b9f1e253c888875228e25ee6015f9",
       "bytes": 13924
+    },
+    "insights/what-is-growth-marketing/assets/what-is-growth-marketing-banner-1200.webp": {
+      "sha256": "5699dda6a48609566686b57ff2738c1f8ee37cd7fad61e66920104b374ba0a1c",
+      "bytes": 29008
+    },
+    "insights/what-is-growth-marketing/assets/what-is-growth-marketing-banner-1200x630.png": {
+      "sha256": "0ab145aaae27d0491741a51de3ae6b3bff33274f1e04ad90fd673afca28be4b7",
+      "bytes": 577648
+    },
+    "insights/what-is-growth-marketing/assets/what-is-growth-marketing-banner-480.webp": {
+      "sha256": "2b808bea00a42e36baaedcc6207383b66cc8ae8ed5f3173fd7ae24c1d08b6f06",
+      "bytes": 10358
+    },
+    "insights/what-is-growth-marketing/assets/what-is-growth-marketing-banner-768.webp": {
+      "sha256": "36a2d9c9dc5ce098c8b3747ff2c3344de7a0fc83dd11901769ff4d5766d77628",
+      "bytes": 17480
+    },
+    "insights/what-is-growth-marketing/assets/what-is-growth-marketing-banner-960.webp": {
+      "sha256": "284ee2201abb71869c9480f4bc60c573b3ada93f5b3e850ed1eb97b0961544de",
+      "bytes": 22046
+    },
+    "insights/what-is-growth-marketing/index.html": {
+      "sha256": "f785f96d218bdffe4b6498fa6bbe5c288819f51ee26cf991dd8a2588e445cf86",
+      "bytes": 22348
     },
     "insights/what-to-look-at-first/index.html": {
       "sha256": "a6c92121de0f75b62f340c63e78a70d8fcf21b06131d174b66fdec8f5fe5112e",
@@ -535,8 +559,8 @@
       "bytes": 1455
     },
     "sitemap-pages.xml": {
-      "sha256": "461982bb0df5a9a02c012ba96076736087867157c21e5ed6c5b56e135fec8fbe",
-      "bytes": 2273
+      "sha256": "fbd4f794c6a5937a0cfe15bba4720155aa660c19ca10a7e0dec325e6a94e30d1",
+      "bytes": 2399
     },
     "sitemap.xml": {
       "sha256": "ef08ab92ca2a570b470e89f8ae7177a1bc5588498d87fb43fed82f5d2448b9a5",
