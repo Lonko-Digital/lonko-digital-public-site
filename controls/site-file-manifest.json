@@ -1,5 +1,5 @@
 {
-  "source_sha": "959a8a33a26c3355b142084e9418cee45fd372c3",
+  "source_sha": "bb96b41a84490d3bbe33757b09fe2065bc667356",
   "file_count": 142,
   "files": {
     ".nojekyll": {
@@ -403,8 +403,8 @@
       "bytes": 17339
     },
     "index.html": {
-      "sha256": "785b584b634df8a1e51aeb90aab291ace2c3445ab15195cb50b1e2cf3bf48f1e",
-      "bytes": 31598
+      "sha256": "74bdcf948474b8260bf36f4281e3c849888190444ff6050fe32c95dd01e852d9",
+      "bytes": 31592
     },
     "insights/aeo-vs-geo-vs-seo/index.html": {
       "sha256": "16975c36ad036d3b8443b38e78cefa0858f5267009ad3e3507ae67b618a12bf7",
