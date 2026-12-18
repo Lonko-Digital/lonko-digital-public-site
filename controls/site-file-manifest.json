@@ -1,5 +1,5 @@
 {
-  "source_sha": "bb96b41a84490d3bbe33757b09fe2065bc667356",
+  "source_sha": "6cfca03fa977cc25c0d67f91625a9b3cb05abebe",
   "file_count": 142,
   "files": {
     ".nojekyll": {
@@ -127,8 +127,8 @@
       "bytes": 1011160
     },
     "chronicles/ai-overviews-local-search-what-changed/index.html": {
-      "sha256": "af80cbdba582d3127781496fc4f1c9b7bb5a6f2abb68ea4590b2663c843a6529",
-      "bytes": 27369
+      "sha256": "cfde819911e968f32b1ef25285d86bc4f6f3ad52140f7b2a912405f4db87eae6",
+      "bytes": 27412
     },
     "chronicles/assets/chronicles.js": {
       "sha256": "c408c8c425b710492b75ba20ee47b7d52ce54f4191fe7d055851ac706900701d",
@@ -175,8 +175,8 @@
       "bytes": 1179292
     },
     "chronicles/chatgpt-ads-small-business-what-changed/index.html": {
-      "sha256": "463e364aafbba53cfa9c4a019bcad468cd1a06801d03ec767ae7ee7312e223f7",
-      "bytes": 26236
+      "sha256": "dcc33707ef6c509f216ba32f1fa880791f1d1a2afdfc88d7bfc3cec42ff29d01",
+      "bytes": 26313
     },
     "chronicles/feed.xml": {
       "sha256": "5bdcf45972a395c81f0baaaf3a78b8256ddcbee9c866d3abcd3e1103dfdb87c9",
@@ -223,8 +223,8 @@
       "bytes": 46742
     },
     "chronicles/google-ads-ai-mode-what-changed/index.html": {
-      "sha256": "4bbc3dfad73dc9c90e46e714fead7db1d4d6d94cffb2e8ad03a3b96130c109c0",
-      "bytes": 33105
+      "sha256": "c7a41a0bc34a1921d2b0cdb0ec57d65957059cd0b54ab0bb4ef410e67ab232f2",
+      "bytes": 33168
     },
     "chronicles/google-call-only-ads-ending-what-changed/assets/google-call-only-ads-shutdown-banner-1200x630-1200.webp": {
       "sha256": "f4815475f4c6919d336e2c8c47ddc2c72d16e5e3f35ed24773c4e40d31b2b2ea",
@@ -291,8 +291,8 @@
       "bytes": 1052060
     },
     "chronicles/google-conversion-lift-small-business-eligibility/index.html": {
-      "sha256": "c9e0df3afc45a6cc1e6015ea83ed376dbf25b03d5732377814afa11fb5f6134a",
-      "bytes": 28133
+      "sha256": "e2fb0621e95675a189d10457efc5ef88facbc7d88e8b5131f01f7e77420d8cf1",
+      "bytes": 28264
     },
     "chronicles/index.html": {
       "sha256": "13e9d9f2d48409372a5c28382f563e408f4147be0a55768181d36dfc52484d4e",
@@ -395,8 +395,8 @@
       "bytes": 718911
     },
     "chronicles/why-we-are-building-lonko/index.html": {
-      "sha256": "ef1a0ceab04cea36f8b8f8aa5c543574bbe799b2630f29b7f940c5b3fa578e45",
-      "bytes": 22619
+      "sha256": "ea502f2162f539a8f232af184516814bf0c7c1bf9714365595398d9c674ce502",
+      "bytes": 22670
     },
     "contact/index.html": {
       "sha256": "15e34972afec4b85a222b18642fb6c7c7a2c5efb18d61e84b19f4ecfb1891b21",
@@ -411,12 +411,12 @@
       "bytes": 24268
     },
     "insights/before-you-increase-your-budget/index.html": {
-      "sha256": "a03af5cce2add8518b95d08d2abf08c43a95bf662a749927c54db3c8bf3fc2cb",
-      "bytes": 12507
+      "sha256": "85434534ea69f760d7b49e765a32119c19de981b04e7ea94c259d4738a73ff48",
+      "bytes": 12681
     },
     "insights/clicks-but-no-leads/index.html": {
-      "sha256": "b78835f606cf7e62467af89ef3a8b8e3b5e4ed31bbe92053f1b3a5c4edf7e527",
-      "bytes": 22324
+      "sha256": "c59170aa5c859cdb26b4c450c78a7f6b4b2c9e6f776c7db9dd94bfe7063c723a",
+      "bytes": 22449
     },
     "insights/customer-acquisition-cost/assets/customer-acquisition-cost-banner-1200.webp": {
       "sha256": "5f3d484868bd3aba0f232979d9e85de0b3df9ee5e12842f22aa4c2a245ef3a11",
@@ -439,12 +439,12 @@
       "bytes": 30592
     },
     "insights/customer-acquisition-cost/index.html": {
-      "sha256": "8be3db67cbd6eea10046f474b9a5170e69e3e0ef13ab8d7df0f05498b4490ad7",
-      "bytes": 24419
+      "sha256": "42faeff8ffa7a94a8877175ae32cbc9236b048360f7a030df1361570dd7d4662",
+      "bytes": 24469
     },
     "insights/facebook-instagram-ads-cost/index.html": {
-      "sha256": "935e64015e85d2527211878d2838333925a443f15adf61e7c426c829cb926814",
-      "bytes": 28342
+      "sha256": "820a0c84750c6600a8aa1b17bafea2fce587e4ef929d5e3437967be620f3a747",
+      "bytes": 28393
     },
     "insights/google-ads-conversions-dropped/index.html": {
       "sha256": "871fc5778b965b73b0be1ab7119ba0d3b1fda8d67733db444b6921acbeacf74d",
@@ -475,32 +475,32 @@
       "bytes": 398081
     },
     "insights/how-much-does-google-ads-cost/index.html": {
-      "sha256": "2618770df882f47f7511e845719f3b497af44bd3929f3b4bd2f17b09ec8155e0",
-      "bytes": 24318
+      "sha256": "0e01eb1c568bdd6e9e9e7c3a4894d9cafbe2bb7f2bd20ad2ab85d46abee3e24e",
+      "bytes": 24363
     },
     "insights/how-to-read-a-recommendation/index.html": {
-      "sha256": "35c0fa690d4b7c809283675e48eb3022dd81489851856bbaf8ebda9d69fbc47b",
-      "bytes": 15539
+      "sha256": "f26649b8abcaefa2a12cead37e9d1d766a42277c523f4b710d0da0511fc26dd6",
+      "bytes": 15648
     },
     "insights/index.html": {
       "sha256": "06c7d65f241679656a00faf3faba06b9496a2abd8fede295d28dc6ad9733a5ae",
       "bytes": 17672
     },
     "insights/is-your-google-ads-agency-doing-a-good-job/index.html": {
-      "sha256": "70644f90cc014cfe608459a2df34134518802ec519dfe290f60f5d5e86d1667d",
-      "bytes": 20837
+      "sha256": "ca14220ba4d232fcc3e7d996c30590eb43f7fa7012d759f199a2dfeb99e3c755",
+      "bytes": 20897
     },
     "insights/marketing-data-second-job/index.html": {
-      "sha256": "f10ed1080243a9be46ebaa112ef62804dab97e51c76ffd3c35a7aff1de65ab1b",
-      "bytes": 12520
+      "sha256": "3d0c9d71308aecdde13a52c7820467ddc70c366b7b18b937d86e54fc891327c1",
+      "bytes": 12573
     },
     "insights/one-good-week-isnt-a-trend/index.html": {
-      "sha256": "1f948c45723ac8b57147ed3bfd1ec2e27c03ceb9158605b730d87bd8a43c63bc",
-      "bytes": 12933
+      "sha256": "a39390f9def756d452970dcba17bb21f7aba6442a15d9999b9e4d978ba3edc9a",
+      "bytes": 12986
     },
     "insights/real-cost-of-not-tracking-conversions/index.html": {
-      "sha256": "b0311c96a2d2785b0f8d31a5680c33172a4b9f1e253c888875228e25ee6015f9",
-      "bytes": 13924
+      "sha256": "7ce3465dfb0a6772b9ceef6c352309128632978675d0c1719ba70072bd6da1d7",
+      "bytes": 13977
     },
     "insights/what-is-growth-marketing/assets/what-is-growth-marketing-banner-1200.webp": {
       "sha256": "5699dda6a48609566686b57ff2738c1f8ee37cd7fad61e66920104b374ba0a1c",
@@ -523,20 +523,20 @@
       "bytes": 22046
     },
     "insights/what-is-growth-marketing/index.html": {
-      "sha256": "f785f96d218bdffe4b6498fa6bbe5c288819f51ee26cf991dd8a2588e445cf86",
-      "bytes": 22348
+      "sha256": "7a341b476715c02f89596c8809235fe62c9f1a54aa5edf549b8d0f309dd585ff",
+      "bytes": 22411
     },
     "insights/what-to-look-at-first/index.html": {
       "sha256": "a6c92121de0f75b62f340c63e78a70d8fcf21b06131d174b66fdec8f5fe5112e",
       "bytes": 13412
     },
     "insights/what-working-actually-means/index.html": {
-      "sha256": "a0c4782982e358a830374f676565202bdf4c9b714d14d0e1c363de2936f61228",
-      "bytes": 12486
+      "sha256": "2d32d68a37ffb92bc5b4c4696a2e8939ed8c3ff3dacd3c4429fcdf6a2f6940df",
+      "bytes": 12541
     },
     "insights/why-clicks-dont-feel-like-progress/index.html": {
-      "sha256": "e72cd924b370efd19c5039f81ea6f6b81bb8428660a1b62195bb97a7dbf99acf",
-      "bytes": 12223
+      "sha256": "f548da48c786016e9dc40d71edbfff5527c303cb385b2bae524eb0c8f251c052",
+      "bytes": 12315
     },
     "llms.txt": {
       "sha256": "89d199f0060294933f177079858f4e9cb99e347b1a740c39710290966c6adb92",
