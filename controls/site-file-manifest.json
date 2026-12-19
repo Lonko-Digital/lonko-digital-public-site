@@ -1,5 +1,5 @@
 {
-  "source_sha": "6cfca03fa977cc25c0d67f91625a9b3cb05abebe",
+  "source_sha": "782fe0f13d88472dfe33b0842b2aabe9068dca71",
   "file_count": 142,
   "files": {
     ".nojekyll": {
@@ -443,8 +443,8 @@
       "bytes": 24469
     },
     "insights/facebook-instagram-ads-cost/index.html": {
-      "sha256": "820a0c84750c6600a8aa1b17bafea2fce587e4ef929d5e3437967be620f3a747",
-      "bytes": 28393
+      "sha256": "75f0dd24ff79f0f7156d7873e74c61978f3f84d9f9f760457d8afcff193cc148",
+      "bytes": 29441
     },
     "insights/google-ads-conversions-dropped/index.html": {
       "sha256": "871fc5778b965b73b0be1ab7119ba0d3b1fda8d67733db444b6921acbeacf74d",
