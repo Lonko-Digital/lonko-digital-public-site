@@ -1726,6 +1726,12 @@ main.legal-page.section--reading h2 {
   font-weight: 500;
 }
 
+.insight-body pre {
+  max-width: 100%;
+  overflow-x: auto;
+  white-space: pre;
+}
+
 @media (max-width: 1100px) and (min-width: 769px) {
   .site-nav ul {
     gap: 0.7rem;
