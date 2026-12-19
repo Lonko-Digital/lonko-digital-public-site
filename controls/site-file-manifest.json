@@ -1,5 +1,5 @@
 {
-  "source_sha": "559736da3ef7b6293757c3f0495a44f036570632",
+  "source_sha": "0c9a2a57c16d6d2bb92cf6cb5aa1793b8634d7fa",
   "file_count": 148,
   "files": {
     ".nojekyll": {
@@ -135,16 +135,16 @@
       "bytes": 12568
     },
     "chronicles/assets/search-index-a.json": {
-      "sha256": "47f386c06c968a48f0177ce1b91f6137c7809c024f944fac81ce1d740e27d3eb",
-      "bytes": 4219
+      "sha256": "afe49ebf028586c6d71b714746a0441df014201fed392ac368f6633700a14512",
+      "bytes": 4217
     },
     "chronicles/assets/search-index-b.json": {
-      "sha256": "19f36b8902c28e4cbb0b27bc37d04a96d0b3577cf7f1913ff87cf48b7c2c4983",
-      "bytes": 81231
+      "sha256": "bd4bb3260271d30e07e9270a7c3ee7449358b7f5ab8234b44c83127f5a5f912f",
+      "bytes": 81173
     },
     "chronicles/assets/search-index.json": {
-      "sha256": "19f36b8902c28e4cbb0b27bc37d04a96d0b3577cf7f1913ff87cf48b7c2c4983",
-      "bytes": 81231
+      "sha256": "bd4bb3260271d30e07e9270a7c3ee7449358b7f5ab8234b44c83127f5a5f912f",
+      "bytes": 81173
     },
     "chronicles/chatgpt-ads-small-business-what-changed/assets/chatgpt-ads-small-business-what-changed-hero-1600x900-1200.webp": {
       "sha256": "9d18f43aa95a676ba029e7909720618841a178c9dd5842ee5830d75c427a9843",
@@ -179,8 +179,8 @@
       "bytes": 26313
     },
     "chronicles/feed.xml": {
-      "sha256": "5bdcf45972a395c81f0baaaf3a78b8256ddcbee9c866d3abcd3e1103dfdb87c9",
-      "bytes": 4252
+      "sha256": "f7af47ccaf303c955d4ea0fe515e0c4252bdf61c39b0ff0fad5567bee6be2049",
+      "bytes": 4250
     },
     "chronicles/google-ads-ai-max-migration-what-changed/assets/google-ads-ai-max-migration-what-changed-hero-1600x900-1200.webp": {
       "sha256": "56f4bb5275e329ba46fa219d082acb915d07e743d2ed6ac8c5abe57289f67585",
@@ -295,8 +295,8 @@
       "bytes": 28264
     },
     "chronicles/index.html": {
-      "sha256": "13e9d9f2d48409372a5c28382f563e408f4147be0a55768181d36dfc52484d4e",
-      "bytes": 27184
+      "sha256": "5a07b81c4bcf4e9cefd85b9d21646f72597a0b88bef4b19369d4c2e55d4f2553",
+      "bytes": 27182
     },
     "chronicles/local-services-ads-new-billing-rules-what-changed/assets/local-services-ads-new-billing-rules-what-changed-hero-1600x900-1200.webp": {
       "sha256": "e5b489db2b7e388030a5013700c6a22c3dba34d50f9e8d7896e49fecd004205f",
@@ -395,8 +395,8 @@
       "bytes": 718911
     },
     "chronicles/why-we-are-building-lonko/index.html": {
-      "sha256": "ea502f2162f539a8f232af184516814bf0c7c1bf9714365595398d9c674ce502",
-      "bytes": 22670
+      "sha256": "b36d60947bd33cc60c88c62d7c00d695ed73bcd749997cb6eece63c292478fe9",
+      "bytes": 22643
     },
     "contact/index.html": {
       "sha256": "15e34972afec4b85a222b18642fb6c7c7a2c5efb18d61e84b19f4ecfb1891b21",
@@ -483,8 +483,8 @@
       "bytes": 15648
     },
     "insights/index.html": {
-      "sha256": "6b761c5fe96246cdecf0e62a01671508980bfd35c63fc71b60e3bb0ba811d8a1",
-      "bytes": 18053
+      "sha256": "8f1c473f30a7baa610284ea4587eeffec6eca61e83e5705d4781ca32c4feecd9",
+      "bytes": 18050
     },
     "insights/is-your-google-ads-agency-doing-a-good-job/index.html": {
       "sha256": "ca14220ba4d232fcc3e7d996c30590eb43f7fa7012d759f199a2dfeb99e3c755",
@@ -579,7 +579,7 @@
       "bytes": 130
     },
     "sitemap-chronicles.xml": {
-      "sha256": "74515447218aedec97bd77a19428826f8bfc25833da75a610feb4d4655dc43bc",
+      "sha256": "d131aa82ae0c717324ec7a208c76de53a0e59accef084d19abe4021d44f3aa30",
       "bytes": 1455
     },
     "sitemap-pages.xml": {
