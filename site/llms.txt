@@ -16,6 +16,10 @@ Lonko Digital is an early-stage company. This website is informational and does 
 
 lonkodigital@gmail.com
 
+## Guides
+
+- [What Is llms.txt? What It Does and Doesn't Do in 2026](https://lonkodigital.com/insights/llms-txt/)
+
 ## Learn more
 
 - About: /about/

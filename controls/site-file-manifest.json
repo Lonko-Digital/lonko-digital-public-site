@@ -1,6 +1,6 @@
 {
-  "source_sha": "782fe0f13d88472dfe33b0842b2aabe9068dca71",
-  "file_count": 142,
+  "source_sha": "1cead5ebbc03a1ccd6540b6f6523cc11d9cbc8db",
+  "file_count": 148,
   "files": {
     ".nojekyll": {
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -483,12 +483,36 @@
       "bytes": 15648
     },
     "insights/index.html": {
-      "sha256": "06c7d65f241679656a00faf3faba06b9496a2abd8fede295d28dc6ad9733a5ae",
-      "bytes": 17672
+      "sha256": "6b761c5fe96246cdecf0e62a01671508980bfd35c63fc71b60e3bb0ba811d8a1",
+      "bytes": 18053
     },
     "insights/is-your-google-ads-agency-doing-a-good-job/index.html": {
       "sha256": "ca14220ba4d232fcc3e7d996c30590eb43f7fa7012d759f199a2dfeb99e3c755",
       "bytes": 20897
+    },
+    "insights/llms-txt/assets/what-is-llms-txt-banner-1200.webp": {
+      "sha256": "6bc38d4ea3a6222dd2e30f3d8a21617c8369095fcc148bbcd857898bc2969afb",
+      "bytes": 20010
+    },
+    "insights/llms-txt/assets/what-is-llms-txt-banner-1200x630.png": {
+      "sha256": "9a020fb6cf27a83d34e3f43cbe5ffac1c953757d84fc4683e17ad1f924fdaf6b",
+      "bytes": 351353
+    },
+    "insights/llms-txt/assets/what-is-llms-txt-banner-480.webp": {
+      "sha256": "6318e73c5df37697ef9ba22229cccc84140ee8f6edac2ec2fee8ab6911611b48",
+      "bytes": 7336
+    },
+    "insights/llms-txt/assets/what-is-llms-txt-banner-768.webp": {
+      "sha256": "33c64126be1d3e04c4f12bf91f399087d57d2ce55ab3a0fc13eb743b61d6b04a",
+      "bytes": 12062
+    },
+    "insights/llms-txt/assets/what-is-llms-txt-banner-960.webp": {
+      "sha256": "566250fedc2634933bfe040aaf01607be15a41438c0fd05aa2f75e61a5b05d33",
+      "bytes": 15158
+    },
+    "insights/llms-txt/index.html": {
+      "sha256": "d0fe134251f8d486b9f1a60462bfb623b1af2dad613b647f0357d5ce1ca6c50b",
+      "bytes": 24778
     },
     "insights/marketing-data-second-job/index.html": {
       "sha256": "3d0c9d71308aecdde13a52c7820467ddc70c366b7b18b937d86e54fc891327c1",
@@ -539,8 +563,8 @@
       "bytes": 12315
     },
     "llms.txt": {
-      "sha256": "89d199f0060294933f177079858f4e9cb99e347b1a740c39710290966c6adb92",
-      "bytes": 1233
+      "sha256": "0faf261781cca56e78cf79411fa27656b8bd9b4ff1a650cd2e1de2e41e3b9cb8",
+      "bytes": 1348
     },
     "notes/confirmed/index.html": {
       "sha256": "180cdf5e69615b044a4811c3b0eb234dfb1fde401acaaee1967a8b0d64e57441",
@@ -559,8 +583,8 @@
       "bytes": 1455
     },
     "sitemap-pages.xml": {
-      "sha256": "fbd4f794c6a5937a0cfe15bba4720155aa660c19ca10a7e0dec325e6a94e30d1",
-      "bytes": 2399
+      "sha256": "ea4c599c8311c42701cee818aa65a29a3b28d3ce375570406d763094288b7fb4",
+      "bytes": 2509
     },
     "sitemap.xml": {
       "sha256": "ef08ab92ca2a570b470e89f8ae7177a1bc5588498d87fb43fed82f5d2448b9a5",
