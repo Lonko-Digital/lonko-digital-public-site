@@ -1,5 +1,5 @@
 {
-  "source_sha": "0c9a2a57c16d6d2bb92cf6cb5aa1793b8634d7fa",
+  "source_sha": "19cc9c516e5f9d4a278e4179d181a82478bb0d24",
   "file_count": 148,
   "files": {
     ".nojekyll": {
@@ -7,8 +7,8 @@
       "bytes": 0
     },
     "404.html": {
-      "sha256": "a2f8ed65b9522765a7b8551bd3691cbf8b04b177354e3a0066bb6694e83ca074",
-      "bytes": 3844
+      "sha256": "84bb1be428aea45c6eaa882375a60ab181bb283ff3bd64c93f78bea1b07ae58d",
+      "bytes": 3840
     },
     "CNAME": {
       "sha256": "8aab0ab92a0b8cd88a0fb3ed2be99b52f6beea2c3745c7d03b971ff560ad5a9f",
@@ -127,24 +127,24 @@
       "bytes": 1011160
     },
     "chronicles/ai-overviews-local-search-what-changed/index.html": {
-      "sha256": "cfde819911e968f32b1ef25285d86bc4f6f3ad52140f7b2a912405f4db87eae6",
-      "bytes": 27412
+      "sha256": "23cf448bd6470d9498524ec4422e40419825f93fe11c877fab138014fa95a066",
+      "bytes": 27382
     },
     "chronicles/assets/chronicles.js": {
-      "sha256": "c408c8c425b710492b75ba20ee47b7d52ce54f4191fe7d055851ac706900701d",
-      "bytes": 12568
+      "sha256": "710fbb5f105eda47d0eb5583057d5a5748a31b217425c935555bdf0e7b99134c",
+      "bytes": 12565
     },
     "chronicles/assets/search-index-a.json": {
-      "sha256": "afe49ebf028586c6d71b714746a0441df014201fed392ac368f6633700a14512",
-      "bytes": 4217
+      "sha256": "2d9d47e05aa909de632b9d14fc5844cb0404d924501466eea4346ffad5745b84",
+      "bytes": 4211
     },
     "chronicles/assets/search-index-b.json": {
-      "sha256": "bd4bb3260271d30e07e9270a7c3ee7449358b7f5ab8234b44c83127f5a5f912f",
-      "bytes": 81173
+      "sha256": "253fb092d52928860f32e493a9d2bda14f7df7fcb35801dd152967fb8d41233b",
+      "bytes": 81316
     },
     "chronicles/assets/search-index.json": {
-      "sha256": "bd4bb3260271d30e07e9270a7c3ee7449358b7f5ab8234b44c83127f5a5f912f",
-      "bytes": 81173
+      "sha256": "253fb092d52928860f32e493a9d2bda14f7df7fcb35801dd152967fb8d41233b",
+      "bytes": 81316
     },
     "chronicles/chatgpt-ads-small-business-what-changed/assets/chatgpt-ads-small-business-what-changed-hero-1600x900-1200.webp": {
       "sha256": "9d18f43aa95a676ba029e7909720618841a178c9dd5842ee5830d75c427a9843",
@@ -175,12 +175,12 @@
       "bytes": 1179292
     },
     "chronicles/chatgpt-ads-small-business-what-changed/index.html": {
-      "sha256": "dcc33707ef6c509f216ba32f1fa880791f1d1a2afdfc88d7bfc3cec42ff29d01",
-      "bytes": 26313
+      "sha256": "10be2b3488b1d951346a5c9912ee8645421d65cbf426b7107908fb94028cc14f",
+      "bytes": 26360
     },
     "chronicles/feed.xml": {
-      "sha256": "f7af47ccaf303c955d4ea0fe515e0c4252bdf61c39b0ff0fad5567bee6be2049",
-      "bytes": 4250
+      "sha256": "31887565560101d00b613bb77551eb17f66c539392b998ddd2baad4c0094f3cc",
+      "bytes": 4244
     },
     "chronicles/google-ads-ai-max-migration-what-changed/assets/google-ads-ai-max-migration-what-changed-hero-1600x900-1200.webp": {
       "sha256": "56f4bb5275e329ba46fa219d082acb915d07e743d2ed6ac8c5abe57289f67585",
@@ -211,8 +211,8 @@
       "bytes": 1104002
     },
     "chronicles/google-ads-ai-max-migration-what-changed/index.html": {
-      "sha256": "3be6c36b7af3a066673b519d55e1c6a29b57713bf89b5d2eb12b4a8fbe72c743",
-      "bytes": 30135
+      "sha256": "6629b2b665135f8d2bad638cbbde2d239082f50be392313050d48ba86f0e21b8",
+      "bytes": 30131
     },
     "chronicles/google-ads-ai-mode-what-changed/assets/google-ads-ai-mode-what-changed-hero-1600x900.webp": {
       "sha256": "2927d1d5928e405eb825b2707eebd2b3d9cd71c10786dd2082333e6fba7e11d5",
@@ -223,8 +223,8 @@
       "bytes": 46742
     },
     "chronicles/google-ads-ai-mode-what-changed/index.html": {
-      "sha256": "c7a41a0bc34a1921d2b0cdb0ec57d65957059cd0b54ab0bb4ef410e67ab232f2",
-      "bytes": 33168
+      "sha256": "3c8864184ef1b3b5d588151fd6128464584c9219821c7c450deb5f82d370ddfa",
+      "bytes": 33156
     },
     "chronicles/google-call-only-ads-ending-what-changed/assets/google-call-only-ads-shutdown-banner-1200x630-1200.webp": {
       "sha256": "f4815475f4c6919d336e2c8c47ddc2c72d16e5e3f35ed24773c4e40d31b2b2ea",
@@ -251,8 +251,8 @@
       "bytes": 1737745
     },
     "chronicles/google-call-only-ads-ending-what-changed/index.html": {
-      "sha256": "0996a0159e3c9d72d6ae47e1e93793276dea636027b492a0cc79e1f587e44424",
-      "bytes": 30451
+      "sha256": "a27f000cb4664a2cf3ac0d0266be3842f5617d584ea8358e2bede9240f4676f8",
+      "bytes": 30445
     },
     "chronicles/google-conversion-lift-small-business-eligibility/assets/google-conversion-lift-small-business-eligibility-chart-budget-threshold-comparison-2400.webp": {
       "sha256": "249334832ef32a27fc7bdca15d68808433b5803a0678fff0e4c07f68d0e007b9",
@@ -291,12 +291,12 @@
       "bytes": 1052060
     },
     "chronicles/google-conversion-lift-small-business-eligibility/index.html": {
-      "sha256": "e2fb0621e95675a189d10457efc5ef88facbc7d88e8b5131f01f7e77420d8cf1",
-      "bytes": 28264
+      "sha256": "c0a680f14e563cfd49f7e8114bfd24765ecd88a7702c16b77f83f8f1d5c14163",
+      "bytes": 28258
     },
     "chronicles/index.html": {
-      "sha256": "5a07b81c4bcf4e9cefd85b9d21646f72597a0b88bef4b19369d4c2e55d4f2553",
-      "bytes": 27182
+      "sha256": "92a81307d716241526de3a37d38a6503ec460d058233d1e0076884a6e035d8ad",
+      "bytes": 27187
     },
     "chronicles/local-services-ads-new-billing-rules-what-changed/assets/local-services-ads-new-billing-rules-what-changed-hero-1600x900-1200.webp": {
       "sha256": "e5b489db2b7e388030a5013700c6a22c3dba34d50f9e8d7896e49fecd004205f",
@@ -327,8 +327,8 @@
       "bytes": 990812
     },
     "chronicles/local-services-ads-new-billing-rules-what-changed/index.html": {
-      "sha256": "1fc51def19200bcf74d52300611a75e11d9eb0a77057299bb921ce5820359212",
-      "bytes": 27469
+      "sha256": "da6ea3df2dfd1430c2dca26a46f6bb6fa496532fd3a9eb4863960f32587c75a2",
+      "bytes": 27512
     },
     "chronicles/meta-product-browsing-opt-out/assets/meta-product-browsing-opt-out-hero-1600x900-1200.webp": {
       "sha256": "dc7bcc09de9571b839c50954362556a6c2e1f76c944615b64b25b7c96adfed7f",
@@ -359,12 +359,12 @@
       "bytes": 919380
     },
     "chronicles/meta-product-browsing-opt-out/index.html": {
-      "sha256": "e6ed806e05871a1d6cdb5560fd1b159bf8f6152890be1cd02bffe9ba55387aa9",
-      "bytes": 30939
+      "sha256": "e2891630ae967d8b22f6f83402ff15b3b86d257c62254f307a9811babcad7ea9",
+      "bytes": 30933
     },
     "chronicles/search/index.html": {
-      "sha256": "5ab97e464d39ec5b12aa244f2d65284c8472cd2d8c8779d99c4a4a492ceb0d54",
-      "bytes": 6001
+      "sha256": "1fe085b21f439ed6d0d2eac87fee8c70d553af4c792b9fbb4f05108f293804ca",
+      "bytes": 5993
     },
     "chronicles/why-we-are-building-lonko/assets/why-we-are-building-lonko-hero-1600x900-1200.webp": {
       "sha256": "fa8e31f9c0036604674ad705f229a78749353905eadd55ec064d6531f9724ca2",
@@ -395,16 +395,16 @@
       "bytes": 718911
     },
     "chronicles/why-we-are-building-lonko/index.html": {
-      "sha256": "b36d60947bd33cc60c88c62d7c00d695ed73bcd749997cb6eece63c292478fe9",
-      "bytes": 22643
+      "sha256": "b14594d402ad2e02725cb4377ceb064ab441813c6383a4163eb20caefafc1372",
+      "bytes": 22678
     },
     "contact/index.html": {
-      "sha256": "15e34972afec4b85a222b18642fb6c7c7a2c5efb18d61e84b19f4ecfb1891b21",
-      "bytes": 17339
+      "sha256": "de241d2acf5c1f531ac5af3d77788966d1f81a9955e1862aba6a72b23a94a3c5",
+      "bytes": 17333
     },
     "index.html": {
-      "sha256": "74bdcf948474b8260bf36f4281e3c849888190444ff6050fe32c95dd01e852d9",
-      "bytes": 31592
+      "sha256": "c61defbb251494a27442365ff709c496377501eca6c023cae12f32f2d32a8f81",
+      "bytes": 31586
     },
     "insights/aeo-vs-geo-vs-seo/index.html": {
       "sha256": "16975c36ad036d3b8443b38e78cefa0858f5267009ad3e3507ae67b618a12bf7",
@@ -415,8 +415,8 @@
       "bytes": 12681
     },
     "insights/clicks-but-no-leads/index.html": {
-      "sha256": "c59170aa5c859cdb26b4c450c78a7f6b4b2c9e6f776c7db9dd94bfe7063c723a",
-      "bytes": 22449
+      "sha256": "7b1fbd2b853af1c2916070bb2216e4360093c992b4eee34923b1da10735f6d16",
+      "bytes": 22443
     },
     "insights/customer-acquisition-cost/assets/customer-acquisition-cost-banner-1200.webp": {
       "sha256": "5f3d484868bd3aba0f232979d9e85de0b3df9ee5e12842f22aa4c2a245ef3a11",
@@ -479,12 +479,12 @@
       "bytes": 24363
     },
     "insights/how-to-read-a-recommendation/index.html": {
-      "sha256": "f26649b8abcaefa2a12cead37e9d1d766a42277c523f4b710d0da0511fc26dd6",
-      "bytes": 15648
+      "sha256": "089f63bec77f941293fc55127be2ed0c46eb11a6e547c355286e8d5a01f1e159",
+      "bytes": 15587
     },
     "insights/index.html": {
-      "sha256": "8f1c473f30a7baa610284ea4587eeffec6eca61e83e5705d4781ca32c4feecd9",
-      "bytes": 18050
+      "sha256": "63beba17f5ba03ad50e04434fa936de43458a0098fd8aba9e894801683177841",
+      "bytes": 18019
     },
     "insights/is-your-google-ads-agency-doing-a-good-job/index.html": {
       "sha256": "ca14220ba4d232fcc3e7d996c30590eb43f7fa7012d759f199a2dfeb99e3c755",
@@ -515,16 +515,16 @@
       "bytes": 24778
     },
     "insights/marketing-data-second-job/index.html": {
-      "sha256": "3d0c9d71308aecdde13a52c7820467ddc70c366b7b18b937d86e54fc891327c1",
-      "bytes": 12573
+      "sha256": "1773a1fd9efc952081f4c00113c1c084ac32a490e2cd6997bae41f4312c3ec71",
+      "bytes": 12529
     },
     "insights/one-good-week-isnt-a-trend/index.html": {
       "sha256": "a39390f9def756d452970dcba17bb21f7aba6442a15d9999b9e4d978ba3edc9a",
       "bytes": 12986
     },
     "insights/real-cost-of-not-tracking-conversions/index.html": {
-      "sha256": "7ce3465dfb0a6772b9ceef6c352309128632978675d0c1719ba70072bd6da1d7",
-      "bytes": 13977
+      "sha256": "b076ce5855c9da9b84ecd14c84d720b07c95984b6723660e0e43fe3f1d49992e",
+      "bytes": 13922
     },
     "insights/what-is-growth-marketing/assets/what-is-growth-marketing-banner-1200.webp": {
       "sha256": "5699dda6a48609566686b57ff2738c1f8ee37cd7fad61e66920104b374ba0a1c",
@@ -551,35 +551,35 @@
       "bytes": 22411
     },
     "insights/what-to-look-at-first/index.html": {
-      "sha256": "a6c92121de0f75b62f340c63e78a70d8fcf21b06131d174b66fdec8f5fe5112e",
-      "bytes": 13412
+      "sha256": "7949e25f4f287fe5a0d614adbf77944261ac14d34bc2bffec45b71994d8ebc32",
+      "bytes": 13363
     },
     "insights/what-working-actually-means/index.html": {
-      "sha256": "2d32d68a37ffb92bc5b4c4696a2e8939ed8c3ff3dacd3c4429fcdf6a2f6940df",
-      "bytes": 12541
+      "sha256": "a037607e08407b4ae1ad0bc5375aeafbbe31701f3fa488f73dd88aef1e4cd9e3",
+      "bytes": 12507
     },
     "insights/why-clicks-dont-feel-like-progress/index.html": {
-      "sha256": "f548da48c786016e9dc40d71edbfff5527c303cb385b2bae524eb0c8f251c052",
-      "bytes": 12315
+      "sha256": "0a9b94325e1a78542d51e1b3b65ebb7683d6f6fdec43660a20dd2725ad05bd85",
+      "bytes": 12274
     },
     "llms.txt": {
       "sha256": "0faf261781cca56e78cf79411fa27656b8bd9b4ff1a650cd2e1de2e41e3b9cb8",
       "bytes": 1348
     },
     "notes/confirmed/index.html": {
-      "sha256": "180cdf5e69615b044a4811c3b0eb234dfb1fde401acaaee1967a8b0d64e57441",
-      "bytes": 19267
+      "sha256": "c75d9e842bd426f7417e87e02f32c8d0955da7054bfc9196193c28e4fc975671",
+      "bytes": 19257
     },
     "privacy/index.html": {
-      "sha256": "ab0fe6deeee02ec407032869c3f08754441451818bde53e3ae6a462e19a6d1c8",
-      "bytes": 17397
+      "sha256": "cf4603455673eb4ea09c2c94eecd2e1e6d3b7c2180458daec277752b6c0cf4e8",
+      "bytes": 17388
     },
     "robots.txt": {
       "sha256": "bdb712a27f84234f644e4a223fcd25efc75e52bdcd74bfbdc6076f11833d714a",
       "bytes": 130
     },
     "sitemap-chronicles.xml": {
-      "sha256": "d131aa82ae0c717324ec7a208c76de53a0e59accef084d19abe4021d44f3aa30",
+      "sha256": "b260435931de62f0b2dcd38252369f12818e5eb0a7425db0515385ec37a0ae65",
       "bytes": 1455
     },
     "sitemap-pages.xml": {
@@ -591,8 +591,8 @@
       "bytes": 293
     },
     "terms/index.html": {
-      "sha256": "2bed8ebda868c41e7f8c7df3235ccc237cfa8aad1c6fec4bf477c11a99833dea",
-      "bytes": 11400
+      "sha256": "806eae8990f160b1fe8852e7874632040f83fdac5f8086368db7a066db9cc5c3",
+      "bytes": 11391
     }
   }
 }

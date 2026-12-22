@@ -260,7 +260,7 @@
     if (igBtn) {
       igBtn.addEventListener("click", function () {
         trackShare(igBtn.getAttribute("data-share-method") || "instagram");
-        copyLink("Link copied — paste it in Instagram.");
+        copyLink("Link copied. Paste it in Instagram.");
       });
     }
     root.querySelectorAll("a[data-share-method]").forEach(function (a) {
